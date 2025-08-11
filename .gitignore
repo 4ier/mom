@@ -68,9 +68,6 @@ tmp/
 *lyrics*.md
 *translation*.md
 
-# Vektor project directory (contains copyrighted content)
-vektor_project/
-
 # Cache
 .cache/
 *.cache
@@ -148,4 +145,4 @@ tmp/
 cache/
 .cache/
 
-vektor/
+output/
