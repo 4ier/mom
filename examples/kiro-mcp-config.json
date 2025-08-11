@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "master-of-metal": {
+      "command": "python",
+      "args": ["start_mcp.py"],
+      "cwd": "/path/to/master-of-metal",
+      "env": {
+        "PYTHONPATH": "/path/to/master-of-metal",
+        "LOG_LEVEL": "INFO"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "search_band",
+        "get_album_info", 
+        "get_lyrics",
+        "get_subgenres",
+        "recommend_similar"
+      ]
+    }
+  }
+}
